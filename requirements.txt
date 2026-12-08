@@ -1,0 +1,9 @@
+torch
+torchvision
+torchmetrics
+pycocotools
+ultralytics
+numpy
+pandas
+matplotlib
+pillow
